@@ -1,0 +1,12 @@
+streamlit
+openai
+faiss-cpu
+pypdf
+numpy
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+faiss-cpu
+
